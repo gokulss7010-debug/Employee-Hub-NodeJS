@@ -1,0 +1,20 @@
+
+{
+  "name": "myfirstnodeapp",
+  "version": "1.0.0",
+  "description": "Employee Hub Website using Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "employee-portal"
+  ],
+  "author": "Gokulnath",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
